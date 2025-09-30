@@ -1,0 +1,273 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+.navbar{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  height: 80px;
+  background-color: rgb(255, 255, 255);
+  padding: 0px 50px;
+}
+.logo img{
+  height: 40px;
+  margin: 5px 0 0 20px;
+}
+
+.titles a{
+  text-decoration: none;
+  color: black;
+  font-size: 18px;
+  margin: 0 15px;
+  font-weight: 500;
+}
+.icons img{
+  height: 30px;
+  margin: 0 10px;
+}
+.header{
+  background-image: url('images/header.png');
+  height: 400px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 50px 0px 0px 50px;
+}
+.header img{
+  width: 100%;
+}
+.header-title{
+  font-size: 40px;
+  font-weight: 600;
+  margin-top: 30px;
+}
+.header-description{
+  font-size: 20px;
+  margin: 10px 0;
+  width: 42%;
+  color: rgb(124, 114, 114);
+}
+.header-button{
+  background-color: #3238f6;
+  color: white;
+  padding: 15px 30px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+
+
+.first{
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  padding: 50px 0;
+  background-color: #f9fafb;
+}
+.types{
+  width: 200px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+}
+.types p{
+  font-size: 18px;
+  font-weight: 500;
+  margin-top: 10px;
+}
+.type{
+  width: 130px;
+  border-radius: 100px;
+}
+
+.second{
+  width: 100%;
+  display: flex;
+  justify-content: space-evenly;
+
+}
+.filter{
+  width: 25%;
+  display: flex;
+  justify-content: center;
+  padding: 20px 0;
+}
+.filter-box{
+  width: 80%;
+  border: 1px solid rgb(204, 183, 183);
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 20px;
+  height: 500px;
+}
+.filter-title{
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+.filter-sub-title{
+  font-size: 16px;
+  font-weight: 500;
+  margin: 10px 0;
+}
+.sort{
+  width: 80%;
+  border: 1px solid rgb(204, 183, 183);
+  border-radius: 10px;
+  padding: 10px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.products{
+  width: 75%;
+
+}
+.cards{
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: space-evenly;
+  padding: 20px 0;
+}
+.card{
+  width: 30%;
+  border: 1px solid rgb(204, 183, 183);
+  border-radius: 15px;
+  padding: 10px;
+}
+
+.card img{
+  width: 100%;
+  border-radius: 15px 15px 0 0;
+}
+
+.card-title{
+  font-size: 20px;
+  font-weight: 600;
+}
+.card-feature{
+  font-size: 16px;
+  color: rgb(124, 114, 114);
+}
+.shopping{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.card-price{
+  font-size: 18px;
+  font-weight: 500;
+
+}
+.card-button{
+  background-color: #3238f6;
+  color: white;
+  padding: 10px 20px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.third{
+  background-color: #f9fafb;
+  padding: 50px 0;
+  text-align: center;
+}
+.third-title{
+  font-size: 30px;
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+.specials{
+  width: 100%;
+  display: flex;
+  justify-content: space-evenly;
+  gap: 20px;
+  padding: 20px 150px;
+}
+.special{
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-direction: column;
+}
+.special-title{
+  font-size: 20px;
+  font-weight: 600;
+  margin: 10px 0;
+}
+.special-description{
+  font-size: 16px;
+  color: rgb(124, 114, 114);
+  text-align: center;
+}
+.special-icon{
+  width: 60px;
+  background-color: #dbeafe;
+  padding: 10px;
+  border-radius: 50px;
+}
+
+.footer{
+  background-color: #1f2937;
+  color: white;
+  padding: 50px 0;
+  display: flex;
+  justify-content: space-around;
+}
+.footer-heading{
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+.logo-section{
+  width: 30%;
+  display: flex;
+  flex-direction: column;
+  padding: 10px 50px;
+}
+.service-section{
+  width: 20%;
+    display: flex;
+  flex-direction: column;
+  padding: 10px 20px;
+
+}
+.links-section{
+  width: 20%;
+    display: flex;
+  flex-direction: column;
+  padding: 10px 20px;
+}
+.links-section a ,.service-section a,.news a{
+  text-decoration: none;
+  color: rgb(239, 232, 232);
+  margin: 8px 0;
+  font-size: 16px;
+}
+.news{
+  width: 30%;
+    display: flex;
+  flex-direction: column;
+  padding: 10px 20px;
+
+}
+.footer-logo img{
+  width: 50px;
+  margin-bottom: 20px;
+}
